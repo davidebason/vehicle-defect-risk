@@ -1,0 +1,25 @@
+sample: 2,405,234 vehicles, 12,388,363 slots
+
+all slots: by the year the slot starts
+  2018:    903,163 slots,   5,370 hold a test of 2019 (0.595%),   2,370 of them start in December, 2.98% of the 79,606 December slots
+  2019:  1,549,734 slots,   4,797 hold a test of 2020 (0.310%),   1,929 of them start in December, 2.30% of the 83,744 December slots
+  2020:  1,529,329 slots,   7,028 hold a test of 2021 (0.460%),   3,587 of them start in December, 2.82% of the 127,141 December slots
+  2021:  1,613,520 slots,   7,113 hold a test of 2022 (0.441%),   3,252 of them start in December, 2.79% of the 116,609 December slots
+  2022:  1,673,236 slots,   7,314 hold a test of 2023 (0.437%),   3,322 of them start in December, 2.93% of the 113,475 December slots
+  2023:  1,691,633 slots,   7,182 hold a test of 2024 (0.425%),   3,308 of them start in December, 3.05% of the 108,577 December slots
+  2024:  1,709,696 slots,   6,803 hold a test of 2025 (0.398%),   3,220 of them start in December, 3.00% of the 107,402 December slots
+  2025:  1,718,052 slots,       0 hold a test of 2026 (0.000%),       0 of them start in December, 0.00% of the 109,507 December slots
+  2018 to 2024: 45,607 of 10,670,311 slots run into the next year (0.427%)
+
+possible rows: by the year the slot starts
+  2018:      2,630 slots,     134 hold a test of 2019 (5.095%),      97 of them start in December, 6.65% of the 1,459 December slots
+  2019:    808,486 slots,   3,859 hold a test of 2020 (0.477%),   1,695 of them start in December, 2.30% of the 73,576 December slots
+  2020:  1,365,141 slots,   6,094 hold a test of 2021 (0.446%),   3,282 of them start in December, 2.77% of the 118,440 December slots
+  2021:  1,468,055 slots,   6,354 hold a test of 2022 (0.433%),   3,036 of them start in December, 2.79% of the 108,665 December slots
+  2022:  1,533,447 slots,   6,537 hold a test of 2023 (0.426%),   3,088 of them start in December, 2.91% of the 105,944 December slots
+  2023:  1,587,210 slots,   6,295 hold a test of 2024 (0.397%),   3,042 of them start in December, 2.98% of the 102,018 December slots
+  2024:  1,602,592 slots,   6,119 hold a test of 2025 (0.382%),   2,998 of them start in December, 2.96% of the 101,372 December slots
+  2025:  1,615,568 slots,       0 hold a test of 2026 (0.000%),       0 of them start in December, 0.00% of the 102,756 December slots
+  2018 to 2024: 35,392 of 8,367,561 slots run into the next year (0.423%)
+
+latest test past 1 January in such a slot: day 1839 of the new year
