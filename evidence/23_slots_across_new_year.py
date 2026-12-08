@@ -1,4 +1,4 @@
-"""How many slots start in one year and hold a test in the next, the look-ahead the yearly split accepts.
+"""How many slots start in one year and hold a test in the next: the look-ahead the split accepts.
 
 Rows go to training or test by the year of the target slot's first test, so a slot starting late in
 a year can hold a retest from the first weeks of the next. For the fold of test year Y, such a slot
@@ -86,8 +86,10 @@ def main() -> None:
             if y < 2025:
                 tot_n += n
                 tot_across += across
-        print(f"  2018 to 2024: {tot_across:,} of {tot_n:,} slots run into the next year "
-              f"({tot_across / tot_n:.3%})")
+        print(
+            f"  2018 to 2024: {tot_across:,} of {tot_n:,} slots run into the next year "
+            f"({tot_across / tot_n:.3%})"
+        )
     [(max_days,)] = con.execute(
         "SELECT max(slot_end - make_date(year(slot_start) + 1, 1, 1)) FROM slots "
         "WHERE year(slot_end) > year(slot_start)"
